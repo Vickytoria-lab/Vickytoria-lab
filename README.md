@@ -1,25 +1,99 @@
-# Victoria Johnson
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Victoria Johnson — Commercial and Business Analyst" width="100%">
+</p>
 
-**Commercial & Business Analyst | Business Intelligence | Commercial Operations**
+<p align="center">
+  <a href="https://victoria-johnson-portfolio.vercel.app"><strong>Professional Portfolio</strong></a> ·
+  <a href="#selected-analytical-work">Selected Projects</a> ·
+  <a href="#technical-toolkit">Technical Skills</a>
+</p>
 
-[View my professional portfolio](https://victoria-johnson-portfolio.vercel.app)
+## Professional profile
 
----
+I combine commercial experience with data analytics to investigate business performance, identify revenue opportunities and support informed decisions. My background spans B2B sales, technical quotations, international business development and market research, complemented by hands-on analytical work using SQL, Excel and Power BI.
 
-## About me
+## Core capabilities
 
-My background combines B2B sales, commercial operations and data analytics. I use data to investigate business performance, understand customer behavior, identify commercial opportunities and translate findings into practical recommendations.
+| Commercial Intelligence | Business Intelligence |
+| :--- | :--- |
+| Market research and competitive analysis | Data modeling and transformation |
+| Pricing and opportunity assessment | KPI development and dashboard design |
+| **Sales & Revenue Operations** | **Business Operations** |
+| Sales performance and customer analysis | Order coordination and discrepancy investigation |
+| CRM workflows and commercial reporting | Requirements analysis and process improvement |
 
-My commercial experience spans technical quotations, sales coordination, international business development, market research and supplier coordination. My analytical work builds on that experience through SQL, Excel and Power BI.
+## Selected analytical work
 
-## Areas of focus
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Commercial & Business Analysis | Data & Business Intelligence |
-| --- | --- |
-| Sales and revenue performance | Data cleaning and transformation |
-| Market research and competitive analysis | Relational data analysis |
-| Pricing and opportunity assessment | Data modeling and KPI development |
-| Customer and commercial operations | Interactive dashboards and reporting |
+### Global Superstore
+**Revenue & profitability analytics**
+
+**51,000+** order records analyzed
+
+Investigated sales performance, profitability and discount patterns to identify sources of margin erosion.
+
+`Power BI` `DAX` `Power Query`
+
+</td>
+<td width="50%" valign="top">
+
+### Vrinda Store
+**Retail revenue analytics**
+
+**₹21.2M** annual revenue analyzed
+
+Investigated a 20% revenue decline between March and November, examining customer segments, product categories and sales channels.
+
+`SQL` `Power BI` `Excel`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Olist E-commerce
+**Customer intelligence**
+
+Examined customer retention, lifetime value and review patterns to understand customer behavior and business opportunities.
+
+`SQL` `Customer Analytics`
+
+</td>
+<td valign="top">
+
+### Hospital Emergency Room
+**Operational analytics**
+
+Examined patient volumes, waiting times and service performance to understand operational bottlenecks.
+
+`Data Analysis` `Reporting`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### London Crime
+**Public sector analytics**
+
+Explored recorded crime patterns over time using time-series analysis.
+
+</td>
+</tr>
+</table>
+
+[Explore the full project portfolio](https://victoria-johnson-portfolio.vercel.app)
+
+## Commercial experience
+
+| Industry | Practical experience |
+| :--- | :--- |
+| Building materials | B2B sales, technical quotations, construction bid support and customer requirements analysis |
+| OEM manufacturing | International business development, market entry research, buyer identification and competitive pricing assessment |
+| Customer operations | Customer communication, order coordination and commercial problem-solving |
 
 ## Technical toolkit
 
@@ -30,32 +104,18 @@ My commercial experience spans technical quotations, sales coordination, interna
 ![DAX](https://img.shields.io/badge/DAX-334155?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power%20Query-334155?style=flat-square)
 
-**Additional skills:** Power Pivot, CRM workflows and foundational Python.
+**Data analysis:** SQL joins, CTEs, window functions, data validation and exploratory analysis.
 
-## Selected analytical projects
+**Business intelligence:** Power BI, DAX measures, Power Query, Power Pivot, data modeling and interactive reporting.
 
-| Project | Business question | Analytical focus |
-| --- | --- | --- |
-| Global Superstore | Where is the business losing profitability? | Sales performance, margins and discount analysis |
-| Vrinda Store | What is driving the decline in retail revenue? | Customer segmentation, channel performance and growth opportunities |
-| Olist E-commerce | How can the business understand customer value and retention? | Customer behavior, lifetime value and reviews |
-| Hospital Emergency Room | Where are the operational bottlenecks? | Patient volumes, waiting times and service performance |
-| London Crime | How do recorded crime patterns change over time? | Time-series analysis |
+**Additional skills:** CRM workflows and foundational Python.
 
-Explore my [portfolio website](https://victoria-johnson-portfolio.vercel.app) for project details.
+## Professional focus
 
-## Commercial experience
+Commercial analytics · Business intelligence · Revenue operations · Market intelligence · Business process improvement
 
-- **Building materials:** B2B sales, technical quotations, construction bid support and customer requirements analysis.
-- **OEM manufacturing:** International business development, market entry research, buyer identification and competitive pricing assessment.
-- **Customer operations:** Customer communication, order coordination and commercial problem-solving.
-
-## Professional interests
-
-Commercial analytics, business intelligence, revenue operations, market intelligence and business process improvement.
-
-I am interested in opportunities where commercial understanding and analytical skills can contribute to better business decisions.
+Open to opportunities that combine business understanding, commercial experience and analytical problem-solving.
 
 ---
 
-[Professional portfolio](https://victoria-johnson-portfolio.vercel.app)
+<p align="center"><a href="https://victoria-johnson-portfolio.vercel.app">victoria-johnson-portfolio.vercel.app</a></p>
